@@ -50,7 +50,7 @@ Returns the job object or 404 if not found.
 **GET /jobs**  
 Returns all jobs sorted by latest first.
 
-### 4. Update job status (Optional Bonus)  
+### 4. Update job status 
 **PATCH /jobs/:id**  
 
 Request body example:
